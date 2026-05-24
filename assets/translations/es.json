@@ -1,0 +1,11 @@
+{
+  "appName": "FinGuard",
+  "dashboard": "Panel",
+  "transactions": "Transacciones",
+  "analytics": "Analítica",
+  "chat": "Asistente IA",
+  "settings": "Configuración",
+  "balance": "Saldo",
+  "income": "Ingresos",
+  "expense": "Gastos"
+}
